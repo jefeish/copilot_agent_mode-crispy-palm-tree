@@ -41,6 +41,110 @@
                 "panel": "shared"
             },
             "problemMatcher": ["$tsc"]
+        },
+        {
+            "label": "🔍 Load: DRY Violations Analysis",
+            "type": "shell",
+            "command": "code",
+            "args": ["${workspaceFolder}/.github/prompts/check-dry-violations.prompt.md"],
+            "group": "prompt",
+            "presentation": {
+                "reveal": "silent"
+            }
+        },
+        {
+            "label": "🔒 Load: Security Code Injection Analysis",
+            "type": "shell",
+            "command": "code",
+            "args": ["${workspaceFolder}/.github/prompts/code-injection.prompt.md"],
+            "group": "prompt",
+            "presentation": {
+                "reveal": "silent"
+            }
+        },
+        {
+            "label": "🛒 Load: Demo Cart Page",
+            "type": "shell",
+            "command": "code",
+            "args": ["${workspaceFolder}/.github/prompts/demo-cart-page.prompt.md"],
+            "group": "prompt",
+            "presentation": {
+                "reveal": "silent"
+            }
+        },
+        {
+            "label": "🧪 Load: Unit Test Coverage Analysis",
+            "type": "shell",
+            "command": "code",
+            "args": ["${workspaceFolder}/.github/prompts/demo-unit-test-coverage.prompt.md"],
+            "group": "prompt",
+            "presentation": {
+                "reveal": "silent"
+            }
+        },
+        {
+            "label": "🤖 Load: Handoff to Copilot Coding Agent",
+            "type": "shell",
+            "command": "code",
+            "args": ["${workspaceFolder}/.github/prompts/handoff-to-copilot-coding-agent.prompt.md"],
+            "group": "prompt",
+            "presentation": {
+                "reveal": "silent"
+            }
+        },
+        {
+            "label": "📊 Load: Model Comparison Analysis",
+            "type": "shell",
+            "command": "code",
+            "args": ["${workspaceFolder}/.github/prompts/model-compare.prompt.md"],
+            "group": "prompt",
+            "presentation": {
+                "reveal": "silent"
+            }
+        },
+        {
+            "label": "📁 Open All Prompts Folder",
+            "type": "shell",
+            "command": "code",
+            "args": ["${workspaceFolder}/.github/prompts/"],
+            "group": "prompt",
+            "presentation": {
+                "reveal": "silent"
+            }
+        },
+        {
+            "label": "📋 Copy DRY Analysis Prompt to Clipboard",
+            "type": "shell",
+            "command": "sh",
+            "args": [
+                "-c",
+                "sed '/^---$/,/^---$/d' '${workspaceFolder}/.github/prompts/check-dry-violations.prompt.md' | pbcopy && echo 'DRY Analysis prompt copied to clipboard! Paste into Copilot Chat.'"
+            ],
+            "group": "prompt",
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared"
+            },
+            "options": {
+                "cwd": "${workspaceFolder}"
+            }
+        },
+        {
+            "label": "📋 Copy Security Analysis Prompt to Clipboard",
+            "type": "shell",
+            "command": "sh",
+            "args": [
+                "-c",
+                "sed '/^---$/,/^---$/d' '${workspaceFolder}/.github/prompts/code-injection.prompt.md' | pbcopy && echo 'Security Analysis prompt copied to clipboard! Paste into Copilot Chat.'"
+            ],
+            "group": "prompt",
+            "presentation": {
+                "reveal": "always",
+                "panel": "shared"
+            },
+            "options": {
+                "cwd": "${workspaceFolder}"
+            }
         }
     ]
 }

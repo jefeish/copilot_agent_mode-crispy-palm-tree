@@ -1,5 +1,6 @@
 ---
 description: 'Help me create a BDD feature file based on user requirements.'
+model: Claude Haiku 4.5 (copilot)
 tools: ['changes', 'codebase', 'editFiles', 'fetch', 'githubRepo', 'runCommands', 'search', 'usages', 'playwright', 'github', 'Azure MCP Server']
 ---
 # BDD Feature File Generator
